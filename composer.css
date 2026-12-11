@@ -187,11 +187,14 @@ ol,
 } */
 
 /* ---- Xia ---- */
-.theme-light {
+/* Chún keeps Obsidian's accent instead of the default Xia accent. */
+.theme-light:not(.composer--ChunScheme-light) {
 	--accent-h: 12;
 	--accent-s: 31%;
 	--accent-l: 60%;
+}
 
+.theme-light {
 	--background-primary: rgb(243, 237, 233);
 	--background-primary-alt: rgb(238, 230, 225);
 	--background-secondary: rgb(232, 223, 217);
@@ -281,11 +284,13 @@ ol,
 	--header-active-bg: rgba(31, 34, 37, 0.03);
 }
 
-.theme-dark {
+.theme-dark:not(.composer--ChunScheme-dark) {
 	--accent-h: 30;
 	--accent-s: 40%;
 	--accent-l: 65%;
+}
 
+.theme-dark {
 	--background-primary: hsl(215, 22%, 15%);
 	--background-primary-alt: hsl(215, 18%, 19%);
 	--background-secondary: hsl(225, 15%, 20%);
@@ -363,6 +368,85 @@ ol,
 	--callout-quote: rgb(158, 158, 158);
 
 	/* 自定义组件 */
+	--nav-button-container-bg: rgba(255, 255, 255, 0.03);
+	--header-active-bg: rgba(255, 255, 255, 0.05);
+}
+
+/* ---- Chun ---- */
+.composer--ChunScheme-light.theme-light {
+	--background-primary: #ffffff;
+	--background-primary-alt: #f7f7f7;
+	--background-secondary: #f2f2f2;
+	--background-secondary-alt: #e6e6e6;
+	--background-gradient: linear-gradient(180deg, #ffffff 0%, #f4f4f4 100%);
+	--background-modifier-border: rgba(0, 0, 0, 0.12);
+	--color-base-00: #ffffff;
+	--color-base-05: #fafafa;
+	--color-base-10: #f5f5f5;
+	--color-base-20: #ebebeb;
+	--color-base-25: #e0e0e0;
+	--color-base-30: #d4d4d4;
+	--color-base-35: #c4c4c4;
+	--color-base-40: #b0b0b0;
+	--color-base-50: #8c8c8c;
+	--color-base-60: #6e6e6e;
+	--color-base-70: #4d4d4d;
+	--color-base-100: #1f1f1f;
+	--bold-color: #141414;
+	--h1-color: #141414;
+	--h2-color: #262626;
+	--h3-color: #3b3b3b;
+	--h4-color: #525252;
+	--h5-color: #6b6b6b;
+	--h6-color: #858585;
+	--inline-code-background: rgba(0, 0, 0, 0.05);
+	--blockquote-border-color: #d4d4d4;
+	--blockquote-background-color: #fafafa;
+	--blockquote-color: #4d4d4d;
+	--codeblock-background: #f5f5f5;
+	--codeblock-caret-color: #1f1f1f;
+	--codeblock-border: #e0e0e0;
+	--embed-border-start: 2px solid #d4d4d4;
+	--callout-quote: rgb(140, 140, 140);
+	--nav-button-container-bg: rgba(0, 0, 0, 0.03);
+	--header-active-bg: rgba(0, 0, 0, 0.04);
+}
+
+.composer--ChunScheme-dark.theme-dark {
+	--background-primary: #121212;
+	--background-primary-alt: #1a1a1a;
+	--background-secondary: #1f1f1f;
+	--background-secondary-alt: #2a2a2a;
+	--background-gradient: linear-gradient(180deg, #161616 0%, #0c0c0c 100%);
+	--background-modifier-border: rgba(255, 255, 255, 0.12);
+	--color-base-00: #121212;
+	--color-base-05: #161616;
+	--color-base-10: #1c1c1c;
+	--color-base-20: #242424;
+	--color-base-25: #2b2b2b;
+	--color-base-30: #333333;
+	--color-base-35: #3d3d3d;
+	--color-base-40: #484848;
+	--color-base-50: #5c5c5c;
+	--color-base-60: #757575;
+	--color-base-70: #9a9a9a;
+	--color-base-100: #e6e6e6;
+	--bold-color: #f5f5f5;
+	--h1-color: #f5f5f5;
+	--h2-color: #e0e0e0;
+	--h3-color: #cccccc;
+	--h4-color: #b5b5b5;
+	--h5-color: #9e9e9e;
+	--h6-color: #878787;
+	--inline-code-background: rgba(255, 255, 255, 0.06);
+	--blockquote-border-color: #3d3d3d;
+	--blockquote-background-color: #1a1a1a;
+	--blockquote-color: #b8b8b8;
+	--codeblock-background: #1c1c1c;
+	--codeblock-caret-color: #d4d4d4;
+	--codeblock-border: #333333;
+	--embed-border-start: 2px solid #3d3d3d;
+	--callout-quote: rgb(150, 150, 150);
 	--nav-button-container-bg: rgba(255, 255, 255, 0.03);
 	--header-active-bg: rgba(255, 255, 255, 0.05);
 }

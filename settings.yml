@@ -24,6 +24,8 @@ settings:
         value: composer--XiaScheme-light
       - label: Qīng 青
         value: composer--QingScheme-light
+      - label: Chún 纯
+        value: composer--ChunScheme-light
   - id: theme-variant-dark
     title: Color Scheme
     title.zh: 暗色主题配色方案
@@ -41,6 +43,8 @@ settings:
         value: composer--XiaScheme-dark
       - label: Qīng 青
         value: composer--QingScheme-dark
+      - label: Chún 纯
+        value: composer--ChunScheme-dark
   - id: typograph-settings
     title: Typograph Settings
     title.zh: 排版设置
